@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive navbar and hero section</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1 class="logo">&diamondsuit; TITANO</h1>
+        <ul class="click" id="clickme">
+            <li><a href="" >home</a></li>
+            <li><a href="">Collection</a></li>
+            <li><a href="">Features</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Reviews</a></li>
+            <li><a href="">Contact</a></li>
+
+        </ul>
+        <div class="menu" onclick="togglemenu()">
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+        </div>
+    </nav>
+
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Timeless Luxury On Your Wrist</h1>
+                <hr class="hr1">
+                <h3>Precision Crafted Premium Watches</h3>
+                <p>Discover elegant timepieces designed with modern craftsmanship, premium materials, and unmatched
+                    durability for every moment.</p>
+
+                <h4>Starting From </h4>
+
+                <h4 class="rs">₹4,999</h4>
+
+                <div class="hero-buttons">
+                    <button class="btn">Shop Now</button>
+                    <button class="outline">Explore Collection</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="ChatGPT Image May 24, 2026, 10_16_24 AM.png" alt="">
+        </div>
+
+    </section>
+</body>
+
+<script>
+    function togglemenu(){
+        document.getElementById("clickme").classList.toggle("active")
+    }
+</script>
+
+</html>
